@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 600px;
+    border: 1px solid black;
+    text-align: center;
+    background-image: url(https://i.pinimg.com/736x/2d/da/2e/2dda2e32f3756a4fa6263c412a603624.jpg);
+    
+}
+
+.background{
+    height: 700px;
+    background-image: url(https://i.pinimg.com/736x/10/61/99/1061998f67704c597d28f92abe8dac8c.jpg);
+    background-attachment: fixed    ;
+}

@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+/* 
+.paragraph{
+      background-color: bisque;
+} 
+
+.paragraph p {
+    color: aquamarine;
+}
+
+.paragraph,
+p{
+    color: blue; */
+/* } */
+
+p::first-letter{
+    font-size: 50px;
+}
+
+.list::first-line{
+    color: brown;
+}
+
+.list li:first-child{
+    color: rgb(117, 0, 0);
+}
+
+.list li:last-child{
+    font-size: 50px;
+}
+
+.list li:nth-child(2){
+       font-size: 60px;
+} 

@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+.box{
+    width: 500px;
+    height: 500px;
+    text-transform: capitalize;
+    border: 1px solid grey;
+    background-color: blanchedalmond;
+    /* margin: auto; */
+    padding: 50px;
+    margin: 50px;
+    
+}
+
+p{
+    background-color: blue;
+    height: 200px;
+    width: 200px;
+}
