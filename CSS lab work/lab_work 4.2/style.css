@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    border: 5px solid black;
+    width: 500px;
+    height: 600px;
+    align-items: center;
+   margin-left: 600px;
+    width: fit-content;
+
+    
+}
+
+
+h1{
+    text-align: center;
+}
+
+.developer{
+   text-align: center;
+   font-style: italic;
+   color: rgb(22, 88, 66);
+   letter-spacing: 3px;
+}
+
+h2{
+    text-align: center;
+    
+    
+}
+
+p{
+    text-align: center;
+}
+.fa-solid{
+    width: 50px;
+    
+}

@@ -1,0 +1,171 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: rgb(218, 220, 221);
+}
+
+
+.container1{
+    background-color: rgba(20, 19, 19, 0.945);
+    width: 100%;
+    height: 200px;
+}
+
+.text-1{
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    font-weight: 600;
+    transform: translateY(50px);
+}
+.text-2{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+    transform: translateY(50px);
+}
+
+.text-3{
+     text-align: center;
+     margin-top: 70px;
+}
+
+.box1{
+    display: inline-block;
+    background-color: white;
+    width: 320px;
+    height: 270px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.img-1{
+    width: 120px;
+    border-radius: 100%;
+    border: 2px solid rgb(213, 3, 255);
+   margin: 10px;
+    margin-top: 28px;
+  
+}
+.img-2{
+     width: 120px;
+    border-radius: 100%;
+    border: 2px solid rgb(213, 3, 255);
+   margin: 10px;
+    margin-top: 28px;
+    /* margin-left: 60px; */
+}
+
+.Bob{
+      transform: translateX(-50px);
+}
+
+.h2.section-title{
+     text-align: center;
+    margin: 40px 0 20px;
+    font-size: 1.5rem;
+    color: #444;
+    font-weight: bold;      
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+      gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+
+}
+.flashcard {
+    background-color: transparent;
+    width: 300px;
+    height: 150px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.flashcard:hover .flashcard-inner {
+    transform: rotateX(180deg);
+}
+
+.flashcard-front, .flashcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    backface-visibility: hidden;
+    border-radius: 8px;
+}
+
+.flashcard-front {
+    background-color: #fff;
+    color: #333;
+    border-left: 5px solid #f1c40f;
+}
+
+
+.html-back {
+    background-color: #3c86e7;
+    color: white;
+    transform: rotateX(180deg);
+}
+
+
+
+
+.text-5{
+    margin-top: 35px;
+    
+}
+
+.box3{
+    display: inline-block;
+     background-color: white;
+    width: 190px;
+    height: 40px;
+    margin: 40px;
+    text-align: center;
+    border-radius: 40px;
+
+}
+
+p{
+    margin-top: 7px;
+}
+
+.slide{
+    background-color: rgb(0, 153, 255);
+}
+
+.glow{
+    background-color: rgb(155, 68, 236);
+    transition-duration: 0.s;
+}
+
+.glow:hover{
+    background-color: blueviolet;
+
+}
+
+
